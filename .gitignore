@@ -1,0 +1,13 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+__pycache__/
+*.pyc
+
+# 派生结果，可重新生成
+output/
+
+# 大文件/中间产物（提交分析用的 csv 即可）
+data/*.rds
+data/*.RData

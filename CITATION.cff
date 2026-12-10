@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the article and this repository."
+type: software
+title: "Replication package: Does disclosing the share of profitable investors move fund demand?"
+authors:
+  - family-names: "Gao"
+    given-names: "Lottie"
+    orcid: "https://orcid.org/0009-0008-4933-9423"
+  - family-names: "Li"
+    given-names: "Jim"
+    orcid: "https://orcid.org/0009-0009-0376-5686"
+year: 2026
+version: "1.0.0"
+license: MIT
+# 拿到 Zenodo 的 DOI 后，取消下面两行的注释并填入
+# doi: "10.5281/zenodo.XXXXXXX"
+# repository-code: "https://github.com/<username>/<repo>"

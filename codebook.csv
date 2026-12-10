@@ -1,0 +1,32 @@
+variable,label,type,range_or_levels,notes
+id,受访者编号,string,,-,上传前改为随机编号
+treat,处理组,integer,0=control 1=treatment,固定于随机化
+start_time,开始时间,datetime,,精确到分钟即可
+duration_sec,总完成时长,integer,秒,-
+consent,知情同意,integer,0/1,-
+q1_purchase,过去两年购买过公募基金,integer,1=是 2=否 3=不确定,非 1 剔除
+q2_skill,自评选基能力,integer,1..5,1=明显更差
+q3_breakeven,一年不亏损主观概率,integer,0..100,,
+q15_years,投基年限,integer,1..5,5=不便回答
+q16_holding,当前持仓,integer,1..6,6=不便回答
+q9_pass,注意力检验,integer,0/1,1=选了「比较同意」
+layout1,第一轮基金 A 位置,integer,1=左 2=右,随机
+order23,二三两轮顺序,integer,1=CD 先 2=EF 先,随机
+layout2,第二轮基金 C 位置,integer,1/2,随机
+layout3,第三轮基金 E 位置,integer,1/2,随机
+alloc1,第一轮配置给高收益基金的比例,integer,0..100,-
+alloc2,第二轮配置比例,integer,0..100,-
+alloc3,第三轮配置比例,integer,0..100,-
+q5_pa,基金 A 盈利概率,integer,0..100,配置后收集
+q6_pb,基金 B 盈利概率,integer,0..100,-
+q7_ra,基金 A 预期一年收益,number,%,-
+q8_rb,基金 B 预期一年收益,number,%,-
+q10_exposure,此前是否见过该指标,integer,1..4,仅处理组
+q11a,解释 (a) 能力不足,integer,1..5,仅处理组
+q11b,解释 (b) 追涨杀跌,integer,1..5,仅处理组
+q11c,解释 (c) 波动回撤,integer,1..5,仅处理组
+q11d,解释 (d) 高风险高回报,integer,1..5,仅处理组
+q12_correct,理解题是否答对,integer,0/1,两组都有（路径错误）
+age,年龄,integer,岁,仅处理组
+edu,教育程度,integer,1..5,仅处理组
+is_sim,平台模拟/预览标记,integer,0/1,若有平台标记优先用
